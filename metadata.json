@@ -1,0 +1,8 @@
+{
+  "name": "Alliance AI - Elite Creator Network",
+  "description": "A high-end SaaS platform connecting brands and creators using strategic AI alignment, featuring professional dashboards, historical analysis, and seamless outreach workflows.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
